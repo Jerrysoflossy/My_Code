@@ -1,2 +1,3 @@
 # My_Code
-Random scripts I've created.
+
+This repository will contain random scripts (mainly Python) that I've created.
