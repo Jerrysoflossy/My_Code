@@ -1,0 +1,24 @@
+# VOWEL COUNTER
+
+
+text = "HELLOBRADAR"
+def count_vowels(text):
+  vowels = "aeiouAEIOU"
+# Ive listed all the vowels as when you use "in" it looks for only ONE letter in the string.
+
+  vowels_in_text = 0
+# Starting count 
+
+  for letter in text:
+  # Lopp through all the letters in string
+
+    if letter in vowels:
+    # Check if the letter is in the list of vowels
+
+        vowels_in_text += 1
+      # Add 1 to vowels_in_text if condition passes.
+
+  return (f"There are {vowels_in_text} in this string.")
+        # Function will now print a string if i print the function itself.
+
+print(count_vowels(text))
